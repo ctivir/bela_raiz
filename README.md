@@ -28,7 +28,7 @@ The backend uses DRF token authentication. Endpoints live under `/api/accounts/`
 Tokens are sent in requests like:
 
 ```
-Authorization: Token bd305975a31fd0c0b745555dd0b9d9280e12f151
+Authorization: Token xxx000
 ```
 
 User roles (`client`, `salon`, `reseller`, `courier`) are chosen at registration and control access throughout the API.
